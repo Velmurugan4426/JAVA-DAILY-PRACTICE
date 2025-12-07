@@ -2,7 +2,7 @@
 
 Programs completed today:
 - Number count from a number
-- Palindrome check
+- Palindrome check 
 - Prime number check
 - Reverse number
 
